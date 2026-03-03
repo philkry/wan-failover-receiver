@@ -1,0 +1,4 @@
+flask==3.1.*
+gunicorn==23.*
+kubernetes==31.*
+pyyaml==6.*
